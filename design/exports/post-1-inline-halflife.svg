@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="780" viewBox="0 0 1400 780" role="img" aria-label="Two-panel timeline comparing a stale verdict read without age information versus with age_hours and an expired flag inline.">
+  <defs>
+    <style>
+      .disp { font-family: 'Space Grotesk', 'Inter', system-ui, sans-serif; }
+      .body { font-family: 'Inter', system-ui, sans-serif; }
+      .mono { font-family: 'IBM Plex Mono', ui-monospace, monospace; }
+    </style>
+    <marker id="arr" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto">
+      <path d="M0,0 L9,4 L0,8 z" fill="#5C6D7F"/>
+    </marker>
+    <marker id="arrTeal" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto">
+      <path d="M0,0 L9,4 L0,8 z" fill="#079BA8"/>
+    </marker>
+  </defs>
+
+  <rect width="1400" height="780" fill="#F7F9FB"/>
+  <text x="48" y="64" class="disp" font-size="28" font-weight="600" fill="#152437">The half-life of a verdict</text>
+  <text x="48" y="92" class="body" font-size="15" fill="#5C6D7F">Same store, same stale verdict — read naively (top) vs read with age computed inline (bottom). Measured 2026-07-15.</text>
+
+  <rect x="48" y="120" width="1304" height="280" rx="14" fill="#FFFFFF" stroke="#C6D1DB"/>
+  <text x="72" y="156" class="mono" font-size="14" letter-spacing="2" fill="#B06F1F">BEFORE v3</text>
+
+  <line x1="100" y1="330" x2="1300" y2="330" stroke="#5C6D7F" stroke-width="2"/>
+  <g class="mono" font-size="12" fill="#5C6D7F">
+    <text x="130" y="354" text-anchor="middle">t₀</text>
+    <text x="330" y="354" text-anchor="middle">t₀+72h</text>
+    <text x="1090" y="354" text-anchor="middle">t₀+279.7h</text>
+  </g>
+  <g stroke="#5C6D7F" stroke-width="2">
+    <line x1="130" y1="324" x2="130" y2="336"/><line x1="330" y1="324" x2="330" y2="336"/><line x1="1090" y1="324" x2="1090" y2="336"/>
+  </g>
+  <rect x="130" y="180" width="200" height="150" fill="#E5E9EE" opacity="0.55"/>
+  <text x="136" y="196" class="mono" font-size="11" fill="#5C6D7F">72h window</text>
+
+  <rect x="106" y="230" width="150" height="58" rx="8" fill="#FFFFFF" stroke="#079BA8" stroke-width="2"/>
+  <text x="118" y="254" class="mono" font-size="12.5" fill="#152437">claim …</text>
+  <text x="118" y="272" class="mono" font-size="11" fill="#5C6D7F">kind: claim</text>
+  <circle cx="290" cy="300" r="18" fill="#FFFFFF" stroke="#1E8B54" stroke-width="3.5"/>
+  <text x="290" y="305" class="mono" font-size="8" fill="#1E8B54" text-anchor="middle">current</text>
+
+  <rect x="1068" y="200" width="44" height="44" rx="8" fill="#5A4FB3"/>
+  <text x="1090" y="227" class="mono" font-size="15" font-weight="600" fill="#FFFFFF" text-anchor="middle">R</text>
+  <path d="M 312 296 C 600 280 900 260 1062 230" stroke="#5C6D7F" stroke-width="1.8" fill="none" marker-end="url(#arr)"/>
+
+  <rect x="1128" y="192" width="196" height="60" rx="8" fill="#F7F9FB" stroke="#C6D1DB"/>
+  <text x="1142" y="218" class="mono" font-size="13" fill="#152437">{ state: "current" }</text>
+  <text x="1142" y="240" class="mono" font-size="11.5" fill="#B06F1F">⚑ no age surfaced</text>
+
+  <rect x="48" y="424" width="1304" height="300" rx="14" fill="#FFFFFF" stroke="#C6D1DB"/>
+  <text x="72" y="460" class="mono" font-size="14" letter-spacing="2" fill="#1E8B54">AFTER v3 — work item 2, merged · not yet deployed</text>
+
+  <line x1="100" y1="648" x2="1300" y2="648" stroke="#5C6D7F" stroke-width="2"/>
+  <g class="mono" font-size="12" fill="#5C6D7F">
+    <text x="130" y="672" text-anchor="middle">t₀</text>
+    <text x="330" y="672" text-anchor="middle">t₀+72h</text>
+    <text x="1090" y="672" text-anchor="middle">t₀+279.7h</text>
+  </g>
+  <g stroke="#5C6D7F" stroke-width="2">
+    <line x1="130" y1="642" x2="130" y2="654"/><line x1="330" y1="642" x2="330" y2="654"/><line x1="1090" y1="642" x2="1090" y2="654"/>
+  </g>
+  <rect x="130" y="492" width="200" height="156" fill="#E5E9EE" opacity="0.55"/>
+  <text x="136" y="508" class="mono" font-size="11" fill="#5C6D7F">72h window</text>
+
+  <rect x="106" y="544" width="150" height="58" rx="8" fill="#FFFFFF" stroke="#079BA8" stroke-width="2"/>
+  <text x="118" y="568" class="mono" font-size="12.5" fill="#152437">claim …</text>
+  <text x="118" y="586" class="mono" font-size="11" fill="#5C6D7F">kind: claim</text>
+  <circle cx="290" cy="614" r="18" fill="#FFFFFF" stroke="#1E8B54" stroke-width="3.5"/>
+  <text x="290" y="619" class="mono" font-size="8" fill="#1E8B54" text-anchor="middle">current</text>
+
+  <rect x="1068" y="500" width="44" height="44" rx="8" fill="#5A4FB3"/>
+  <text x="1090" y="527" class="mono" font-size="15" font-weight="600" fill="#FFFFFF" text-anchor="middle">R</text>
+  <path d="M 312 610 C 600 590 900 560 1062 530" stroke="#5C6D7F" stroke-width="1.8" fill="none" marker-end="url(#arr)"/>
+
+  <rect x="1112" y="480" width="252" height="112" rx="8" fill="#F7F9FB" stroke="#C6D1DB"/>
+  <text x="1126" y="506" class="mono" font-size="12.5" fill="#152437">{ state: "current",</text>
+  <text x="1126" y="526" class="mono" font-size="12.5" fill="#152437">  checked_at: t₀,</text>
+  <text x="1126" y="546" class="mono" font-size="12.5" fill="#152437">  age_hours: 279.7,</text>
+  <text x="1126" y="566" class="mono" font-size="12.5" font-weight="600" fill="#B06F1F">  freshness: "expired" }</text>
+
+  <path d="M 1238 592 C 1238 690 760 706 400 692" stroke="#079BA8" stroke-width="1.8" fill="none" stroke-dasharray="6 4" marker-end="url(#arrTeal)"/>
+  <text x="700" y="714" class="body" font-size="13.5" fill="#079BA8" text-anchor="middle">expiry arrives inline and forces a re-reconcile before the fact is relied on</text>
+
+  <text x="48" y="766" class="body" font-size="13" fill="#5C6D7F">The same verdict, read 279.7 hours after it was computed, against a 72-hour freshness window. Before v3 the read returns confident state with no age; after, age is computed at read time.</text>
+</svg>
