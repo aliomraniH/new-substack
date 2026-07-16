@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="Hero: a verification verdict aging from current to expired while the world it described moves on. Oldest verdict served: 279.7 hours against a 72 hour window.">
+  <defs>
+    <linearGradient id="decay" gradientUnits="userSpaceOnUse" x1="700" y1="256" x2="966" y2="256">
+      <stop offset="0" stop-color="#1E8B54"/>
+      <stop offset="0.55" stop-color="#B06F1F"/>
+      <stop offset="1" stop-color="#B06F1F"/>
+    </linearGradient>
+    <style>
+      .disp { font-family: 'Space Grotesk', 'Inter', system-ui, sans-serif; }
+      .body { font-family: 'Inter', system-ui, sans-serif; }
+      .mono { font-family: 'IBM Plex Mono', ui-monospace, monospace; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="630" fill="#E5E9EE"/>
+
+  <text x="46" y="600" class="disp" font-size="340" font-weight="600" fill="#152437" opacity="0.10">01</text>
+
+  <text x="56" y="86" class="mono" font-size="14" letter-spacing="2.5" fill="#5C6D7F">COORDINATION MEMORY / FIELD NOTES · 01</text>
+  <text x="56" y="168" class="disp" font-size="46" font-weight="600" fill="#152437">A verdict is a</text>
+  <text x="56" y="222" class="disp" font-size="46" font-weight="600"><tspan fill="#B06F1F">snapshot,</tspan><tspan fill="#152437"> not a</tspan></text>
+  <text x="56" y="276" class="disp" font-size="46" font-weight="600" fill="#152437">subscription</text>
+
+  <text x="56" y="420" class="disp" font-size="86" font-weight="600" fill="#152437">279.7h</text>
+  <text x="56" y="454" class="mono" font-size="16" fill="#5C6D7F">oldest verdict served · window 72h</text>
+
+  <line x1="520" y1="0" x2="520" y2="630" stroke="#079BA8" stroke-width="3"/>
+  <line x1="527" y1="0" x2="527" y2="630" stroke="#079BA8" stroke-width="1.5"/>
+
+  <rect x="556" y="54" width="600" height="522" rx="14" fill="#FFFFFF" stroke="#C6D1DB"/>
+
+  <rect x="800" y="92" width="320" height="64" rx="8" fill="#152437"/>
+  <text x="820" y="119" class="mono" font-size="14" fill="#F7F9FB">world · github</text>
+  <text x="820" y="141" class="mono" font-size="13" fill="#B06F1F">sha 398b38ae… superseded 07-13</text>
+  <path d="M 760 124 L 792 124" stroke="#5C6D7F" stroke-width="2" marker-end="none" stroke-dasharray="4 4"/>
+
+  <rect x="608" y="300" width="120" height="130" fill="#F7F9FB" stroke="#C6D1DB" stroke-dasharray="5 4"/>
+  <text x="608" y="292" class="mono" font-size="12" fill="#5C6D7F">claim_staleness_hours: 72</text>
+
+  <line x1="600" y1="430" x2="1120" y2="430" stroke="#5C6D7F" stroke-width="2"/>
+  <g class="mono" font-size="13" fill="#5C6D7F">
+    <text x="600" y="456">Jul 3</text>
+    <text x="836" y="456">Jul 13</text>
+    <text x="946" y="456">Jul 14</text>
+    <text x="1066" y="456">Jul 15</text>
+  </g>
+  <g stroke="#5C6D7F" stroke-width="2">
+    <line x1="608" y1="424" x2="608" y2="436"/>
+    <line x1="856" y1="424" x2="856" y2="436"/>
+    <line x1="966" y1="424" x2="966" y2="436"/>
+    <line x1="1086" y1="424" x2="1086" y2="436"/>
+  </g>
+
+  <rect x="600" y="318" width="196" height="72" rx="8" fill="#FFFFFF" stroke="#079BA8" stroke-width="2"/>
+  <text x="614" y="346" class="mono" font-size="14" fill="#152437">claim/p2-build…</text>
+  <text x="614" y="368" class="mono" font-size="12" fill="#5C6D7F">kind: claim</text>
+
+  <line x1="700" y1="256" x2="966" y2="256" stroke="url(#decay)" stroke-width="4" stroke-linecap="round"/>
+
+  <circle cx="668" cy="256" r="26" fill="#FFFFFF" stroke="#1E8B54" stroke-width="4"/>
+  <text x="668" y="252" class="mono" font-size="11" fill="#1E8B54" text-anchor="middle">current</text>
+  <text x="668" y="266" class="mono" font-size="10" fill="#5C6D7F" text-anchor="middle">07-03</text>
+  <line x1="668" y1="282" x2="668" y2="318" stroke="#5C6D7F" stroke-width="1.5" stroke-dasharray="3 3"/>
+
+  <rect x="944" y="196" width="44" height="44" rx="8" fill="#5A4FB3"/>
+  <text x="966" y="223" class="mono" font-size="15" font-weight="600" fill="#FFFFFF" text-anchor="middle">R</text>
+  <line x1="966" y1="240" x2="966" y2="252" stroke="#5A4FB3" stroke-width="2"/>
+  <circle cx="966" cy="256" r="5" fill="#B06F1F"/>
+  <text x="1000" y="216" class="body" font-size="14" fill="#152437">read as fresh,</text>
+  <text x="1000" y="234" class="body" font-size="14" fill="#152437">279.7h later</text>
+
+  <text x="600" y="505" class="body" font-size="14.5" fill="#5C6D7F">The verdict was computed once and stayed green in the store.</text>
+  <text x="600" y="526" class="body" font-size="14.5" fill="#5C6D7F">The world moved on July 13. Nobody asked again until July 15.</text>
+</svg>

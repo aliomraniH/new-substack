@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<!-- @dsCard group="Blog — page layouts" -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blog mock — Post 1 as published</title>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#E5E9EE; --panel:#F7F9FB; --card:#FFFFFF; --ink:#152437;
+    --muted:#5C6D7F; --line:#C6D1DB;
+    --teal:#079BA8; --amber:#B06F1F; --indigo:#5A4FB3; --green:#1E8B54;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--panel);color:var(--ink);font-family:Inter,system-ui,sans-serif}
+  .masthead{background:var(--bg);border-bottom:1px solid var(--line);padding:14px 0}
+  .masthead .inner{max-width:720px;margin:0 auto;padding:0 20px;display:flex;align-items:baseline;gap:14px}
+  .pubname{font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:19px}
+  .pubname .tick{color:var(--teal)}
+  .pubtag{font-family:'IBM Plex Mono',monospace;font-size:10.5px;color:var(--muted);letter-spacing:1px}
+  article{max-width:720px;margin:0 auto;padding:36px 20px 80px}
+  .kicker{font-family:'IBM Plex Mono',monospace;font-size:11.5px;letter-spacing:2.5px;color:var(--muted);margin-bottom:14px}
+  h1{font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:40px;line-height:1.12;margin:0 0 10px}
+  h1 .accent{color:var(--amber)}
+  .dek{font-size:18px;color:var(--muted);line-height:1.5;margin:0 0 18px}
+  .byline{display:flex;gap:10px;align-items:center;font-size:13px;color:var(--muted);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:12px 0;margin-bottom:28px}
+  .byline .dot{width:28px;height:28px;border-radius:50%;background:var(--indigo);color:#fff;display:flex;align-items:center;justify-content:center;font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:13px}
+  .heroframe{border:1px solid var(--line);border-radius:10px;overflow:hidden;margin:0 0 8px;background:var(--bg)}
+  .heroframe object{width:100%;display:block;aspect-ratio:1200/630}
+  figcaption{font-size:13.5px;color:var(--muted);line-height:1.55;margin:8px 2px 34px}
+  p{font-size:16.5px;line-height:1.72;margin:0 0 22px}
+  h2{font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:24px;margin:38px 0 14px}
+  code{font-family:'IBM Plex Mono',monospace;font-size:14px;background:var(--bg);border:1px solid var(--line);border-radius:4px;padding:1px 5px}
+  .pull{border-left:3px solid var(--teal);padding:6px 0 6px 20px;margin:30px 0;font-family:'Space Grotesk',sans-serif;font-size:21px;line-height:1.4;color:var(--ink)}
+  .statrow{display:flex;gap:14px;margin:30px 0}
+  .stat{flex:1;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px}
+  .stat .n{font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:30px}
+  .stat .l{font-family:'IBM Plex Mono',monospace;font-size:10.5px;color:var(--muted);margin-top:4px}
+  .figframe{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px;margin:30px 0 8px}
+  .figframe object{width:100%;display:block;aspect-ratio:1400/780}
+  .status-note{font-family:'IBM Plex Mono',monospace;font-size:12.5px;color:var(--amber);background:var(--card);border:1px dashed var(--line);border-radius:8px;padding:12px 14px;margin:30px 0}
+  .endmark{color:var(--teal);font-family:'Space Grotesk',sans-serif;font-weight:600}
+  .series-nav{margin-top:56px;border-top:2px solid var(--ink);padding-top:18px}
+  .series-nav .h{font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:2px;color:var(--muted);margin-bottom:12px}
+  .series-nav a{display:flex;gap:12px;align-items:baseline;text-decoration:none;color:var(--ink);padding:9px 0;border-bottom:1px solid var(--line);font-size:15px}
+  .series-nav .num{font-family:'Space Grotesk',sans-serif;font-weight:600;color:var(--muted)}
+  .series-nav .this{color:var(--muted)}
+</style>
+</head>
+<body>
+
+<div class="masthead"><div class="inner">
+  <div class="pubname">Field Notes <span class="tick">‖</span> Coordination Memory</div>
+  <div class="pubtag">instruments, not opinions</div>
+</div></div>
+
+<article>
+  <div class="kicker">COORDINATION MEMORY / FIELD NOTES · 01 · JULY 2026</div>
+  <h1>A verdict is a <span class="accent">snapshot</span>, not a subscription</h1>
+  <p class="dek">Our store verified a fact, filed the verdict, and served it with confidence for 279.7 hours after the world had moved on. Nothing malfunctioned. That is the uncomfortable part.</p>
+  <div class="byline"><div class="dot">A</div><div><strong style="color:var(--ink)">Ali Omrani</strong> · 8 min read · post 1 of 4</div></div>
+
+  <figure>
+    <div class="heroframe"><object type="image/svg+xml" data="post-1-hero.svg" aria-label="Hero: a verdict aging while the world moves"></object></div>
+    <figcaption>The verdict chip is computed once and stays green in the store while the world card moves. The 72-hour freshness window is the shaded band; the read happens 279.7 hours out. Measured 2026-07-15.</figcaption>
+  </figure>
+
+  <p>On July 14th, a context pack assembled for a build session reported that a known data defect was still live in our memory store. It cited a verification verdict as evidence. The verdict was real, correctly computed, and stored append-only, exactly as designed. It was also describing a world that had stopped existing the day before.</p>
+
+  <div class="statrow">
+    <div class="stat"><div class="n" style="color:var(--amber)">279.7h</div><div class="l">oldest verdict served</div></div>
+    <div class="stat"><div class="n">72h</div><div class="l">declared freshness window</div></div>
+    <div class="stat"><div class="n">3</div><div class="l">namespaces, one failure shape</div></div>
+  </div>
+
+  <h2>The mechanism</h2>
+  <p>A verdict is the output of a comparison between a stored claim and the world <em>at one instant</em>. The claim half is frozen in the store. The world half keeps moving. The verdict — sitting there with the durability of a fact — is actually the most perishable object in the system. A stale verdict does not look wrong: <code>current</code>, computed eleven days ago, reads as reassurance.</p>
+
+  <div class="pull">Verification is a decaying assertion about an instant. Nobody re-runs the camera for you.</div>
+
+  <figure>
+    <div class="figframe"><object type="image/svg+xml" data="post-1-inline-halflife.svg" aria-label="Half-life of a verdict, before and after v3"></object></div>
+    <figcaption>The same verdict, read 279.7 hours after it was computed, against a 72-hour window. Before v3 the read returns confident state with no age; after, <code>age_hours</code> is computed at read time and expiry arrives inline. Merged, not yet deployed.</figcaption>
+  </figure>
+
+  <h2>The fix that shipped</h2>
+  <p>Every verdict read now returns <code>checked_at</code> and <code>age_hours</code> beside the state; past the window it carries <code>freshness: "expired"</code> inline — in the read path itself, not in a separate health report a diligent reader might consult.</p>
+
+  <div class="status-note">status: merged (PR #12, 330 tests) · NOT deployed — nothing here claims production until the post-deploy probe passes</div>
+
+  <p>The verdict was correct on July 3rd. Nobody asked it again until July 15th. The store now makes sure that when nobody asks, the verdict says so itself. <span class="endmark">‖</span></p>
+
+  <nav class="series-nav">
+    <div class="h">THE SERIES — COORDINATION MEMORY / FIELD NOTES</div>
+    <a><span class="num">01</span> A verdict is a snapshot, not a subscription <span class="this">· you are here</span></a>
+    <a><span class="num">02</span> Two projects, one bug</a>
+    <a><span class="num">03</span> Server bugs wearing skill costumes</a>
+    <a><span class="num">04</span> 1,506 bytes to say OK</a>
+  </nav>
+</article>
+
+</body>
+</html>

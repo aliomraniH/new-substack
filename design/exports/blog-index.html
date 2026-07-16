@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<!-- @dsCard group="Blog — page layouts" -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blog mock — publication home</title>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#E5E9EE; --panel:#F7F9FB; --card:#FFFFFF; --ink:#152437;
+    --muted:#5C6D7F; --line:#C6D1DB;
+    --teal:#079BA8; --amber:#B06F1F; --indigo:#5A4FB3; --green:#1E8B54;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--panel);color:var(--ink);font-family:Inter,system-ui,sans-serif}
+  .hero{background:var(--bg);border-bottom:1px solid var(--line);position:relative;overflow:hidden}
+  .hero .wall{position:absolute;top:0;bottom:0;right:22%;border-left:3px solid var(--teal)}
+  .hero .wall:after{content:"";position:absolute;top:0;bottom:0;left:5px;border-left:1.5px solid var(--teal)}
+  .hero .inner{max-width:860px;margin:0 auto;padding:56px 20px 46px}
+  .pubname{font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:40px;line-height:1.1}
+  .pubname .tick{color:var(--teal)}
+  .pubtag{font-family:'IBM Plex Mono',monospace;font-size:12.5px;color:var(--muted);letter-spacing:2px;margin-top:12px}
+  .pubdesc{max-width:520px;color:var(--muted);font-size:16px;line-height:1.6;margin-top:16px}
+  .sub{display:inline-block;margin-top:22px;background:var(--ink);color:#fff;font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:15px;padding:10px 22px;border-radius:8px}
+  main{max-width:860px;margin:0 auto;padding:36px 20px 90px}
+  .shead{font-family:'IBM Plex Mono',monospace;font-size:11.5px;letter-spacing:2.5px;color:var(--muted);margin:8px 0 18px}
+  .post{display:grid;grid-template-columns:64px 1fr 200px;gap:20px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px;margin-bottom:16px;align-items:center}
+  .post .num{font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:38px;color:var(--line)}
+  .post h3{font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:21px;margin:0 0 6px}
+  .post .dek{color:var(--muted);font-size:14.5px;line-height:1.5;margin:0 0 8px}
+  .post .metaline{font-family:'IBM Plex Mono',monospace;font-size:11px;color:var(--muted)}
+  .chip{display:inline-block;font-family:'IBM Plex Mono',monospace;font-size:11px;border:1.5px solid;border-radius:999px;padding:3px 10px}
+  .post .stat{text-align:right}
+  .post .stat .n{font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:26px}
+  .post .stat .l{font-family:'IBM Plex Mono',monospace;font-size:10px;color:var(--muted);margin-top:2px}
+  .a1{color:var(--amber)} .a2{color:var(--indigo)} .a3{color:var(--teal)} .a4{color:var(--green)}
+  footer{border-top:1px solid var(--line);background:var(--bg)}
+  footer .inner{max-width:860px;margin:0 auto;padding:18px 20px;font-family:'IBM Plex Mono',monospace;font-size:11px;color:var(--muted)}
+</style>
+</head>
+<body>
+
+<div class="hero">
+  <div class="wall"></div>
+  <div class="inner">
+    <div class="pubname">Field Notes <span class="tick">‖</span><br>Coordination Memory</div>
+    <div class="pubtag">INSTRUMENTS, NOT OPINIONS</div>
+    <p class="pubdesc">Readings from a live multi-agent memory store: verdicts that decay, writes that vanish, envelopes that bury their one important bit — and the server fixes that retired the prose rules patching them. Every number re-derivable; nulls published.</p>
+    <span class="sub">Subscribe</span>
+  </div>
+</div>
+
+<main>
+  <div class="shead">SERIES 01 — THE v3 FIELD NOTES · 4 POSTS</div>
+
+  <div class="post">
+    <div class="num">01</div>
+    <div>
+      <h3>A verdict is a <span class="a1">snapshot</span>, not a subscription</h3>
+      <p class="dek">Our store verified a fact, filed the verdict, and served it with confidence for 279.7 hours after the world moved on. Nothing malfunctioned. That is the uncomfortable part.</p>
+      <div class="metaline">8 MIN · <span class="chip a1" style="border-color:currentColor">decay</span></div>
+    </div>
+    <div class="stat"><div class="n a1">279.7h</div><div class="l">verdict age · window 72h</div></div>
+  </div>
+
+  <div class="post">
+    <div class="num">02</div>
+    <div>
+      <h3>Two projects, <span class="a2">one bug</span></h3>
+      <p class="dek">The write returned success. The value it claimed to have stored was not the value in the store. One project produced a rule; the other produced a missing row.</p>
+      <div class="metaline">9 MIN · <span class="chip a2" style="border-color:currentColor">idempotency</span></div>
+    </div>
+    <div class="stat"><div class="n a2">×2</div><div class="l">same bug, independent projects</div></div>
+  </div>
+
+  <div class="post">
+    <div class="num">03</div>
+    <div>
+      <h3>Server bugs wearing skill <span class="a3">costumes</span></h3>
+      <p class="dek">A curator wrote seven characters where a machine needed forty — and was right about everything except the part machines check. The fix was never a better sentence.</p>
+      <div class="metaline">10 MIN · <span class="chip a3" style="border-color:currentColor">platform vs skill</span></div>
+    </div>
+    <div class="stat"><div class="n a3">27.2%</div><div class="l">best-model ISR · AgentIF</div></div>
+  </div>
+
+  <div class="post">
+    <div class="num">04</div>
+    <div>
+      <h3>1,506 bytes to say <span class="a4">OK</span></h3>
+      <p class="dek">We serialized one acknowledgment and counted: 34 fields, at least 7 of them holding fragments of the only answer that matters. Plus the null result we pre-registered — and kept.</p>
+      <div class="metaline">9 MIN · <span class="chip a4" style="border-color:currentColor">instrumentation</span></div>
+    </div>
+    <div class="stat"><div class="n a4">34</div><div class="l">fields to say one thing</div></div>
+  </div>
+</main>
+
+<footer><div class="inner">field notes ‖ coordination memory · every claim carries provenance · publish gate: operator-only</div></footer>
+
+</body>
+</html>
